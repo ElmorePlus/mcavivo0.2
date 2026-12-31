@@ -1,0 +1,16 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="GPL-3.0-only"
+
+[[mods]]
+modId="mcavivo"
+version="0.2.0"
+displayName="MCA Vivo"
+description="Extensão do MCA Reborn com aldeões mais expressivos."
+
+[[dependencies.mcavivo]]
+modId="mca"
+mandatory=true
+versionRange="[7.6,)"
+ordering="AFTER"
+side="BOTH"
